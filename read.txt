@@ -3,3 +3,5 @@ git clone
 git add
 git commit
 git push
+git new
+git pull
